@@ -44,7 +44,7 @@ jobs:
           tar -czf dist/purplle-retail-intelligence-${{ github.ref_name }}.tar.gz app pipeline config docs requirements*.txt Dockerfile api.Dockerfile docker-compose.yml
           
       - name: Create GitHub Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: |
             sbom-api.spdx.json
