@@ -14,7 +14,7 @@ anyio==4.13.0
     #   starlette
     #   watchfiles
 cachetools==7.1.4
-    # via -r /Users/keshabkumar/purplle-retail-intelligence/requirements-api.in
+    # via -r requirements-api.in
 certifi==2026.5.20
     # via
     #   httpcore
@@ -22,7 +22,9 @@ certifi==2026.5.20
 click==8.4.1
     # via uvicorn
 fastapi==0.136.3
-    # via -r /Users/keshabkumar/purplle-retail-intelligence/requirements-api.in
+    # via -r requirements-api.in
+greenlet==3.5.2
+    # via sqlalchemy
 h11==0.16.0
     # via
     #   httpcore
@@ -32,22 +34,22 @@ httpcore==1.0.9
 httptools==0.8.0
     # via uvicorn
 httpx==0.28.1
-    # via -r /Users/keshabkumar/purplle-retail-intelligence/requirements-api.in
+    # via -r requirements-api.in
 idna==3.18
     # via
     #   anyio
     #   httpx
 numpy==2.4.6
     # via
-    #   -r /Users/keshabkumar/purplle-retail-intelligence/requirements-api.in
+    #   -r requirements-api.in
     #   pandas
 pandas==3.0.3
-    # via -r /Users/keshabkumar/purplle-retail-intelligence/requirements-api.in
+    # via -r requirements-api.in
 psycopg2-binary==2.9.12
-    # via -r /Users/keshabkumar/purplle-retail-intelligence/requirements-api.in
+    # via -r requirements-api.in
 pydantic==2.13.4
     # via
-    #   -r /Users/keshabkumar/purplle-retail-intelligence/requirements-api.in
+    #   -r requirements-api.in
     #   fastapi
 pydantic-core==2.46.4
     # via pydantic
@@ -59,8 +61,8 @@ pyyaml==6.0.3
     # via uvicorn
 six==1.17.0
     # via python-dateutil
-sqlalchemy==2.0.50
-    # via -r /Users/keshabkumar/purplle-retail-intelligence/requirements-api.in
+sqlalchemy==2.0.51
+    # via -r requirements-api.in
 starlette==1.2.1
     # via fastapi
 typing-extensions==4.15.0
@@ -77,12 +79,12 @@ typing-inspection==0.4.2
     #   fastapi
     #   pydantic
 uvicorn[standard]==0.49.0
-    # via -r /Users/keshabkumar/purplle-retail-intelligence/requirements-api.in
+    # via -r requirements-api.in
 uvloop==0.22.1
     # via uvicorn
 watchfiles==1.2.0
     # via uvicorn
 websockets==16.0
     # via
-    #   -r /Users/keshabkumar/purplle-retail-intelligence/requirements-api.in
+    #   -r requirements-api.in
     #   uvicorn
